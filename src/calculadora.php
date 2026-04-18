@@ -6,7 +6,7 @@
  * Permite realizar operaciones matemáticas básicas.
  *
  * @author Diego Perez
- * @version 1.0
+ * @version 2.0
  */
 class Calculadora {
 
@@ -30,5 +30,16 @@ class Calculadora {
      */
     public function restar($a, $b) {
         return $a - $b;
+    }
+
+    /**
+     * Multiplica dos números
+     *
+     * @param float $a Primer número
+     * @param float $b Segundo número
+     * @return float Resultado de la multiplicacion
+     */
+    public function multiplicar($a, $b) {
+        return $a * $b;
     }
 }

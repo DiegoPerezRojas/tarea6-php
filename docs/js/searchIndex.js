@@ -16,6 +16,11 @@ Search.appendIndex(
             "summary": "Resta\u0020dos\u0020n\u00FAmeros",
             "url": "classes/Calculadora.html#method_restar"
         },                {
+            "fqsen": "\\Calculadora\u003A\u003Amultiplicar\u0028\u0029",
+            "name": "multiplicar",
+            "summary": "Multiplica\u0020dos\u0020n\u00FAmeros",
+            "url": "classes/Calculadora.html#method_multiplicar"
+        },                {
             "fqsen": "\\",
             "name": "\\",
             "summary": "",
